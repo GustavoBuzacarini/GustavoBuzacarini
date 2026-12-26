@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=750&color=88CE02&background=00000000&center=true&width=600&fade=false&lines=Aspiring+Full+Stack+Developer"
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=750&color=88CE02&background=00000000&center=true&width=600&fade=false&lines=Aspiring+AI+Engineer"
          alt="Typing SVG" />
   </a>
 </div>
@@ -20,11 +20,12 @@
 
 ## About me
 
-I'm a CS student and front-end developer based in Brazil, currently building my skills toward becoming a Full Stack developer. I love creating interactive, visually engaging experiences on the web — from smooth animations to dark-aesthetic UIs.
+I'm a Computer Science student based in Brazil, working toward becoming an AI Engineer, with a special interest in cybersecurity. My focus is Python, and I have hands-on experience building APIs and integrating AI models into applications.
 
-- 🎓 2nd year Computer Science student
-- 💻 Currently deep in **Phase 2 of Dev Art** — UI/UX with HTML, CSS, JS & GSAP
-- 🚀 Goal: Full Stack Developer (Front-end → Back-end → the whole stack)
+- 🎓 Computer Science student at UNISAGRADO
+- 💻 Building APIs with Java, Spring Boot and Node.js, including AI features with Spring AI
+- 🔐 Studying networking and cybersecurity
+- 🚀 Goal: AI Engineer
 - 🌱 Always learning, always shipping
 
 ---
@@ -33,19 +34,23 @@ I'm a CS student and front-end developer based in Brazil, currently building my 
 
 **Currently working with:**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Studying next:**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
 ---
 
@@ -53,6 +58,12 @@ I'm a CS student and front-end developer based in Brazil, currently building my 
 
 | Project | Description | Stack |
 |---------|-------------|-------|
+| [**Voice Budget**](https://github.com/GustavoBuzacarini/orcamento-por-voz-ia) | 🎙️ API that records and answers questions about expenses by voice, using speech transcription and tool calling | Java · Spring Boot · Spring AI · MySQL · Docker |
+| [**ReservaLab**](https://github.com/MatheusRisatti/ReservaLab) | 🧪 Lab equipment booking platform with schedule conflict control, built by a two-person team | React · TypeScript · Node.js · PostgreSQL |
+| [**Appointment Scheduling API**](https://github.com/GustavoBuzacarini/agendamento-consultas-api) | 🏥 Clinic scheduling with service priority, role-based login and Swagger docs | Java · Spring Boot · PostgreSQL · JWT |
+| [**Nexus Cup**](https://github.com/GustavoBuzacarini/nexus-cup) | 🎮 Landing page for an e-sports festival, with schedule and tickets | HTML · CSS · JavaScript · GSAP |
+
+---------|-------------|-------|
 | [**dt-money**](https://github.com/GustavoBuzacarini/dt-money) | 💰 Financial control app — track income & expenses with modal form, summary cards and transaction table | React · TypeScript · Radix UI · Axios |
 | [**i-do**](https://github.com/GustavoBuzacarini/i-do) | ✅ Task management app with routing and clean UI components | React · TypeScript · Tailwind · React Router |
 | [**Pringles**](https://github.com/GustavoBuzacarini/Pringles) | 🚀 Reimagined landing page — faster, dynamic, and modern | HTML · CSS |
@@ -75,10 +86,10 @@ I'm a CS student and front-end developer based in Brazil, currently building my 
 ## Studying now
 
 ```
-📚 UI/UX Design — HTML, CSS, JavaScript & GSAP  (Dev Art · Phase 2)
-🔢 Data Structures in C++  (university)
-📐 Calculus & Linear Algebra  (university)
-🔜 Next up: Node.js → SQL → Full Stack
+🔐 Cybersecurity Fundamentals  (Cisco Networking Academy)
+🤖 Professional Machine Learning Engineer path  (Google Skills)
+🐍 Python applied to AI  (self-study)
+🔜 Next up: FastAPI → Machine Learning
 ```
 
 ---
